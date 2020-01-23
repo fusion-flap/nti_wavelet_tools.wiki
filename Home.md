@@ -12,6 +12,19 @@ We follow the following Git branching policy: http://nvie.com/posts/a-successful
 
 Branch old-trunk is an exemption: Here we have many new (and old) features in different stages of development. These features can be developed in branches branching from old-trunk, and eventually merged into development through cherry-picking.
 
+# Guideline for setting up local work-environment for contributing in an existing repo
+
+Usually, your aim is to develop or contribute with some coding to an existing repository. For this specific task, an issue should exist. If not, create one!
+1. Create an issue for your contribution (if not yet existent) [link for issues](https://github.com/fusion-flap/nti-wavelet-tools/issues)
+2. Create a development branch for the specific issue (let's call it issue-branch) from the develop-branch (if not yet existent) (daaah.).
+
+We are done for now with the GitHub interface, finally, we can start to work on our (precious) computer.
+
+3. Clone the master branch ($$_git clone https://github.com/fusion-flap/nti-wavelet-tools.git_) 
+4. Checkout the branch on which you want to work ($$_git checkout issue-branch_)
+5. Develop your code
+6. **Commit/push/pull to be finished**
+ 
 # Old project
 
 The old project wiki is to be found here: https://deep.reak.bme.hu/projects/wavelet/wiki (Warning: all repository-related instructions are already obsolete!)
