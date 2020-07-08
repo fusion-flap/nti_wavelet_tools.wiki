@@ -5,3 +5,4 @@
 2. Two or more plotting windows should be enabled.
 3. Plotting windows should contain setters for all the relevant plotting options.
 4. All issues discussed and updated.
+5. Spectrogram calculation example routine to be added to issue #17 by @poloskeipeter.
