@@ -10,6 +10,16 @@
 
 
 # 2020.07.17.
-1. Current main GUI has been restructured, suggesting strong separation from signal processing and customized plotting.
-2. Spectrogram calculation example has been added
-3. Input parameter validator example has been found, to be implemented.
+1. Load and save processed data function was implemented, with basic functionality, but might need to be made a precise.
+2. Current main GUI has been restructured, suggesting strong separation from signal processing and customized plotting.
+3. Spectrogram calculation example has been added.
+4. Input parameter validator example has been found, to be implemented.
+
+
+- #26 Data structure might need restructuring. At the initialization of the self.data, it should be declared as a dictionary (or class), which should be later filled up. Should be compatible with load_raw_signal, and load_processed_data. 
+- #26 Defining a data class, if a specific variable is updated clear rest of the variables. >> to be checked.
+- Load signal exception handling might cause freezing of the program.
+- Python memory handling might be problematic, to be discussed.
+- regexp definition >> maybe it would be nice to handle scientific notation
+- modenumber calculation with high priority!
+- modenumber plotting with cursor displaying modenumber
