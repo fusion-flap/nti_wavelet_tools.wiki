@@ -27,3 +27,8 @@
 1. Regular expressions have been implemented & pushed back to the repo.
 2. Discuss what kind of input should be allowed at specific lineEdits.
 3. Pre-calculation input check could be kept as an option for more sophisticated input check (e.g.: not to run out of memory)
+
+- rational numbers could start with zeros! 
+- int regular expression renaming to pos_int
+- sampling freq - Q, step - N+, window length - Q, freq.res - N+, order - Q (to be revised once we will have a cwt function), mode_cal_avg - Q, mode_cal_range - Q, mode_cal_step - Q 
+- Discret scale -> rename to scale resolution
