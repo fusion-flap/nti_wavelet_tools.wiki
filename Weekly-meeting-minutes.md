@@ -1,5 +1,4 @@
 # 2020.07.08.
-
 1. The functionality of the calculation (main) window will and with loading and saving the processed signals and initializing plotting windows.
 1.a. Plotting of supposed end result (spectrogram/mode number) in an unoptimized raw format could be plotted into the calculation panel.
 2. Two or more plotting windows should be enabled.
@@ -23,3 +22,8 @@
 - regexp definition >> maybe it would be nice to handle scientific notation
 - modenumber calculation with high priority!
 - modenumber plotting with cursor displaying modenumber
+
+# 2020.07.24.
+1. Regular expressions have been implemented & pushed back to the repo.
+2. Discuss what kind of input should be allowed at specific lineEdits.
+3. Pre-calculation input check could be kept as an option for more sophisticated input check (e.g.: not to run out of memory)
