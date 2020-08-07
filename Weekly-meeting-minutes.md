@@ -35,3 +35,7 @@
 - PG: coloring of modenumber figures - combination somehow of fitting residuals, signal energy and coherence?
 
 # 2020.08.07.
+1. Regular expression checks implemented, reviewed.
+2. Data object will be written by Marci. Properties can be based on `datablock` in https://github.com/fusion-flap/nti-wavelet-tools/blob/master/nti_wavelet_gui.pro
+3. A meeting should be organized with FLAP people somewhen in the 1-4 September range by Gergo. Inclusion of calculation features in the FLAP core should be considered. As a temporary solution, these can be part of the NWT data object.
+4. Downsampling will not be implemented in the first round. Will look into the standard solutions by scipy later.
