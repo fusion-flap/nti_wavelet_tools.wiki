@@ -33,3 +33,5 @@
 - sampling freq - Q, step - N+, window length - Q, freq.res - N+, order - Q (to be revised once we will have a cwt function), mode_cal_avg - Q, mode_cal_range - Q, mode_cal_step - Q 
 - Discret scale -> rename to scale resolution
 - PG: coloring of modenumber figures - combination somehow of fitting residuals, signal energy and coherence?
+
+# 2020.08.07.
