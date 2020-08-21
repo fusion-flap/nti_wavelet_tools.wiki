@@ -45,4 +45,5 @@
 # 2020.08.21.
 1. Different calculated parameters from raw signal should be a `datablock` property (sampling frequency, signal length), GUI should get it from there.
 2. Gergo organizes meeting with FLAP folks - September 4 preferably.
-3. 
+3. Quick plot looks awesome.
+4. Detailed plotting might need to save userprofile for custom settings.
