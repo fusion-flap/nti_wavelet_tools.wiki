@@ -48,3 +48,4 @@
 3. Quick plot looks awesome.
 4. Detailed plotting might need to save "userprofile" for custom settings.
 5. `datablock` could be loaded and saved to both .h5 and .flap extensions, should be clarified how.
+6. Marci implements `datablock` in the core, GUI creates and empty object of it, and load/raw/signal loads data into this structure. (load and save should be a function of the `datablock`).
