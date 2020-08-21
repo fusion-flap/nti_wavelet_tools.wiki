@@ -37,7 +37,7 @@
 # 2020.08.07.
 1. Regular expression checks implemented, reviewed.
 2. Data object will be written by Marci. Properties can be based on `datablock` in https://github.com/fusion-flap/nti-wavelet-tools/blob/master/nti_wavelet_gui.pro
-3. A meeting should be organized with FLAP people somewhen in the 1-4 September range by Gergo. Inclusion of calculation features in the FLAP core should be considered. As a temporary solution, these can be part of the NWT data object.
+3. A meeting should be organized with FLAP people sometime in the 1-4 September range by Gergo. The inclusion of calculation features in the FLAP core should be considered. As a temporary solution, these can be part of the NWT data object.
 4. Downsampling will not be implemented in the first round. Will look into the standard solutions by scipy later.
 5. Commented https://github.com/fusion-flap/nti-wavelet-tools/commit/c86146c18edafbd6360f5461f7e64ee08a9a552b
 6. Quick plot (by Peti) reviewed, looks fancy.
@@ -46,4 +46,5 @@
 1. Different calculated parameters from raw signal should be a `datablock` property (sampling frequency, signal length), GUI should get it from there.
 2. Gergo organizes meeting with FLAP folks - September 4 preferably.
 3. Quick plot looks awesome.
-4. Detailed plotting might need to save userprofile for custom settings.
+4. Detailed plotting might need to save "userprofile" for custom settings.
+5. `datablock` could be loaded and saved to both .h5 and .flap extensions, should be clarified how.
