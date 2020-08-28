@@ -54,4 +54,7 @@
 1. Reviewed current status of the core module.
 2. Peti tested: readsav is to be imported directly from scipy.io, some problem with use of convert_dict_to_flap (maybe with unflattened IDL sav file)
 3. IDL processed sav files can be handled with Python. Peti commented some useful commands to https://github.com/fusion-flap/nti-wavelet-tools/issues/19. Based on this, it was decided to retry implementing the reading of IDL sav files as produced by released versions of the NTI Wavelet Tools.
-4. reset of variables ahould be added before loading (inside try-except)
+4. reset of variables should be added before loading (inside try-except)
+5. Pickle save needs to be sorted.
+6. NTI in NTI Wavelet Tools needs to be figured out, logo designed, and custom save file extension decided. 
+7. Load switch routine to be added, which switches between load routines based on the extension.
