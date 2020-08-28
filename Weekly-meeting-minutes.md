@@ -49,3 +49,8 @@
 4. Detailed plotting might need to save "userprofile" for custom settings.
 5. `datablock` could be loaded and saved to both .h5 and .flap extensions, should be clarified how.
 6. Marci implements `datablock` in the core, GUI creates and empty object of it, and load/raw/signal loads data into this structure. (load and save should be a function of the `datablock`).
+
+# 2020.08.28.
+1. Reviewed current status of the core module.
+2. Peti tested: readsav is to be imported directly from scipy.io, some problem with use of convert_dict_to_flap (maybe with unflattened IDL sav file)
+3. IDL processed sav files can be handled with Python. Peti commented some useful commands to https://github.com/fusion-flap/nti-wavelet-tools/issues/19. Based on this, it was decided to retry implementing the reading of IDL sav files as produced by released versions of the NTI Wavelet Tools.
