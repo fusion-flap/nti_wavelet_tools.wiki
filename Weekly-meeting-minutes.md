@@ -57,7 +57,9 @@ A. Reviewed current status of the core module.
  3. reset of variables should be added before loading (inside try-except)
  4. Pickle save needs to be sorted.
  5. Load switch routine to be added, which switches between load routines based on the extension. 
+
 B. NTI in NTI Wavelet Tools needs to be figured out, logo designed, and custom save file extension decided.
+
 C. GUI Plotting reviewed
  6. Mode numbers are to be plotted on the hue colour scale with maximum intensity.
  7. Marci will write a few useful data access commands to https://github.com/fusion-flap/nti-wavelet-tools/issues/18
