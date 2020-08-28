@@ -52,6 +52,7 @@
 
 # 2020.08.28.
 A. Reviewed current status of the core module.
+
  1. Peti tested: readsav is to be imported directly from scipy.io, some problem with use of convert_dict_to_flap (maybe with unflattened IDL sav file)
  2. IDL processed sav files can be handled with Python. Peti commented some useful commands to https://github.com/fusion-flap/nti-wavelet-tools/issues/19. Based on this, it was decided to retry implementing the reading of IDL sav files as produced by released versions of the NTI Wavelet Tools.
  3. reset of variables should be added before loading (inside try-except)
@@ -61,5 +62,6 @@ A. Reviewed current status of the core module.
 B. NTI in NTI Wavelet Tools needs to be figured out, logo designed, and custom save file extension decided.
 
 C. GUI Plotting reviewed
+
  6. Mode numbers are to be plotted on the hue colour scale with maximum intensity.
  7. Marci will write a few useful data access commands to https://github.com/fusion-flap/nti-wavelet-tools/issues/18
