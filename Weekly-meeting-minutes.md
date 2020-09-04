@@ -68,7 +68,11 @@ C. GUI Plotting reviewed
 
 # 2020.09.04.
 
-1. FLAP -meeting happened
-2. Old IDL NTI wavelet tools was presented.
-3. New python wavelet tools was presented.
-4. New routines should go to FLAP
+1. FLAP - NTIWT meeting happened.
+2. Old IDL NTI Wavelet Tools was presented by Gergo.
+3. New python wavelet tools was presented by Peti.
+4. FLAP could provide the backbone for the frontend of the new Python gui.
+5. New routines (spectrogram, modenumber, coherence etc.) could be added to FLAP as methods&functions. But this needs the restructuring of the current FLAP object. 
+6. A master object was recommended which could provide the basis of later calculations through inheritance. 
+7. Interactive plot functionality - calculate phase-relative probe position graph clicking on the given time-frequency point.
+8. Custom colorscale was suggested by Gabor for modenumber plotting blue1->red1->green1->blue2->... (N = 0-1-2-3-4->...) 
