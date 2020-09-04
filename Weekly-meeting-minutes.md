@@ -65,3 +65,10 @@ C. GUI Plotting reviewed
 
  6. Mode numbers are to be plotted on the hue colour scale with maximum intensity.
  7. Marci will write a few useful data access commands to https://github.com/fusion-flap/nti-wavelet-tools/issues/18
+
+# 2020.09.04.
+
+1. FLAP -meeting happened
+2. Old IDL NTI wavelet tools was presented.
+3. New python wavelet tools was presented.
+4. New routines should go to FLAP
