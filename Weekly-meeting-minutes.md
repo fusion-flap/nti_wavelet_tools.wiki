@@ -76,3 +76,15 @@ C. GUI Plotting reviewed
 6. A master object was recommended which could provide the basis of later calculations through inheritance. 
 7. Interactive plot functionality - calculate phase-relative probe position graph clicking on the given time-frequency point.
 8. Custom colorscale was suggested by Gabor for modenumber plotting blue1->red1->green1->blue2->... (N = 0-1-2-3-4->...) 
+
+# 2020.09.11.
+
+1. FLAP working session, where the end goal is to create NTIWT compatible bare FLAP class, from where we would inherit.
+2. In the long term the python version will be the main branch.
+3. Detailed plotting - given time-frequency point -> phase-diagram (modenumber) / at spectrogram --> polar coordinate & amplitude
+4. Colorscale for modenumber plotting?
+5. For next week have a 100% ready
+6. Plotting in the detailed plotting window with multiplotting? (marking the position of the phase-diagram, making export a single figure easy)
+7. Time axis overlayed? - correct it
+8. Covert byte_to_string to be remove
+
