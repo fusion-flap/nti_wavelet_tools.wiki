@@ -88,3 +88,11 @@ C. GUI Plotting reviewed
 7. Time axis overlayed? - correct it
 8. Covert byte_to_string to be remove
 
+# 2020.09.21.
+
+1. Text on the quick plot is nice. It is ok that it is moveable. Just let it have a white background so that it is visible if someone decides to have it on the plot.
+2. All placeholders are to be filled in with some sensible text.
+3. Marci will finish the reading till Wednesday.
+4. Custom mode number colour scale looks fantastic!
+5. Time axis is still too crowded. Peti needs help in fixing.
+6. Calling of new GUI with data was discussed. `Core` could be filled and used to initialize the GUI.
