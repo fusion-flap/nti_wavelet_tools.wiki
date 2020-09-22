@@ -96,3 +96,6 @@ C. GUI Plotting reviewed
 4. Custom mode number colour scale looks fantastic!
 5. Time axis is still too crowded. Peti needs help in fixing.
 6. Calling of new GUI with data was discussed. `Core` could be filled and used to initialize the GUI.
+7. Unused functionality should be hidden. Commented or otherwise.
+8. Merge to development next week.
+9. Everyone should test the GUI.
