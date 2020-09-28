@@ -99,3 +99,13 @@ C. GUI Plotting reviewed
 7. Unused functionality should be hidden. Commented or otherwise.
 8. Merge to development next week.
 9. Everyone should test the GUI.
+
+#2020.09.28.
+
+1. Data object can handle wavelet transforms, but importing all relevant data should be checked (Marci).
+2. Long-term issues will not necessarily be closed but can be moved to next release.
+3. After the merge of the python-new-GUI branch, in the course of the further development, issue-specific branches will be created to facilitate parallel development. Pull requests to development will be reviewed.
+4. Name has been discussed. New logo to be revisited. https://github.com/fusion-flap/nti-wavelet-tools/issues/31
+5. Peti will sort out the coordinate ambiguity. https://github.com/fusion-flap/nti-wavelet-tools/issues/18
+6. Menu discussed. Limited functionality to be implemented. https://github.com/fusion-flap/nti-wavelet-tools/issues/4
+7. Gergo will do IDL-Python integration on Thursday. https://github.com/fusion-flap/nti-wavelet-tools/issues/30
