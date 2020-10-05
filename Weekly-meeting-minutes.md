@@ -109,3 +109,10 @@ C. GUI Plotting reviewed
 5. Peti will sort out the coordinate ambiguity. https://github.com/fusion-flap/nti-wavelet-tools/issues/18
 6. Menu discussed. Limited functionality to be implemented. https://github.com/fusion-flap/nti-wavelet-tools/issues/4
 7. Gergo will do IDL-Python integration on Thursday. https://github.com/fusion-flap/nti-wavelet-tools/issues/30
+
+#2020.10.05.
+1. Installation guide should be formulated. It should be going into the README.md. Marci will implement it.
+2. User's guide would be nice.
+3. Spectrogram -> energy density (plus update colorscale).
+4. Reset should reset plot window as well.
+5. Partial calculations should be supported. (like spectrogram done and we only want to reset modenumber calculation)
