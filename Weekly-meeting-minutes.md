@@ -116,3 +116,5 @@ C. GUI Plotting reviewed
 3. Spectrogram -> energy density (plus update colorscale).
 4. Reset should reset plot window as well.
 5. Partial calculations should be supported. (like spectrogram done and we only want to reset modenumber calculation)
+6. Plotting, low frequency (DC) can distort colorscale, it might be beneficial to ignore low frequency DC, and recolor just "interesting part".
+7. Short wait might be nice after loading data. (to have time to print into logging)
