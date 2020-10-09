@@ -24,6 +24,10 @@ We are done for now with the GitHub interface, finally, we can start to work on 
 4. Checkout the branch on which you want to work ($$_git checkout issue-branch_)
 5. Develop your code
 6. **Commit/push/pull to be finished**
+
+# Useful links
+
+1. For reviewing pull requests: [link](https://help.github.jp/enterprise/2.11/user/articles/reviewing-proposed-changes-in-a-pull-request/)
  
 # Old project
 
