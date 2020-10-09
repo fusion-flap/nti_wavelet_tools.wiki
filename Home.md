@@ -20,7 +20,7 @@ Usually, your aim is to develop or contribute with some coding to an existing re
 
 We are done for now with the GitHub interface, finally, we can start to work on our (precious) computer.
 
-3. Clone the master branch 
+3. Clone the master branch in a proper location (create a work folder for it)
 > $$_git clone https://github.com/fusion-flap/nti-wavelet-tools.git_
 
 4. Checkout the branch on which you want to work 
@@ -37,6 +37,7 @@ We are done for now with the GitHub interface, finally, we can start to work on 
 
 7. Once the development of the issue is done, it should be merged back to the development branch.
 
+It must be noted, that the signal processing toolbox is reliant on the presence of the following repo: https://github.com/fusion-flap/flap
 # Useful links
 
 1. Short description for reviewing pull requests: [link](https://help.github.jp/enterprise/2.11/user/articles/reviewing-proposed-changes-in-a-pull-request/)
