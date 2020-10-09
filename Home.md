@@ -14,9 +14,9 @@ Branch old-trunk is an exemption: Here we have many new (and old) features in di
 
 # Guideline for setting up local work-environment for contributing in an existing repo
 
-Usually, your aim is to develop or contribute with some coding to an existing repository. For this specific task, an issue should exist. If not, create one!
+Usually, your aim is to develop or contribute with some coding to an existing repository. For this specific task, an issue & branch should exist. If not, create one!
 1. Create an issue for your contribution (if not yet existent) [link for issues](https://github.com/fusion-flap/nti-wavelet-tools/issues)
-2. Create a development branch for the specific issue (let's call it issue-branch) from the develop-branch (if not yet existent) (daaah.).
+2. Create a development branch for the specific issue (let's call it issue-branch) from the develop-branch (if not yet existent).
 
 We are done for now with the GitHub interface, finally, we can start to work on our (precious) computer.
 
