@@ -14,30 +14,34 @@ Branch old-trunk is an exemption: Here we have many new (and old) features in di
 
 # Guideline for setting up local work-environment for contributing in an existing repo
 
+It must be noted, that the python version of the signal processing toolbox is reliant on the local presence of the following repo: https://github.com/fusion-flap/flap thus for full functionality this repo should be cloned, and placed in the python path as well:
+> $$_git clone https://github.com/fusion-flap/flap.git_
+
+> placing the "flap" folder in the python path (this can be found in Spyder Tools/PYTHONPATH manager/add path/_flap_path_)
+
 Usually, your aim is to develop or contribute with some coding to an existing repository. For this specific task, an issue & branch should exist. If not, create one!
-1. Create an issue for your contribution (if not yet existent) [link for issues](https://github.com/fusion-flap/nti-wavelet-tools/issues)
-2. Create a development branch for the specific issue (let's call it issue-branch) from the develop-branch (if not yet existent).
+* Create an issue for your contribution (if not yet existent) [link for issues](https://github.com/fusion-flap/nti-wavelet-tools/issues)
+* Create a development branch for the specific issue (let's call it issue-branch) from the develop-branch (if not yet existent).
 
 We are done for now with the GitHub interface, finally, we can start to work on our (precious) computer.
 
-3. Clone the master branch in a proper location (create a work folder for it)
+* Clone the master branch in a proper location (create a work folder for it)
 > $$_git clone https://github.com/fusion-flap/nti-wavelet-tools.git_
 
-4. Checkout the branch on which you want to work 
+* Checkout the branch on which you want to work 
 
 > $$_git checkout issue-branch_
 
-5. Develop your code
-6. Once you are happy with it or workday is over, and it works (preferably tested!), you shall add, commit, and push your modification to the issue-branch 
+* Develop your code
+* Once you are happy with it or workday is over, and it works (preferably tested!), you shall add, commit, and push your modification to the issue-branch 
 > $$_git add your_modified_file.py_
 
 > $$_git commit -m '#IssueNumber short message'_
 
 > $$_git push_
 
-7. Once the development of the issue is done, it should be merged back to the development branch.
+* Once the development of the issue is done, it should be merged back to the development branch.
 
-It must be noted, that the signal processing toolbox is reliant on the presence of the following repo: https://github.com/fusion-flap/flap
 # Useful links
 
 1. Short description for reviewing pull requests: [link](https://help.github.jp/enterprise/2.11/user/articles/reviewing-proposed-changes-in-a-pull-request/)
