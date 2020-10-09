@@ -39,7 +39,7 @@ We are done for now with the GitHub interface, finally, we can start to work on 
 
 # Useful links
 
-1. For reviewing pull requests: [link](https://help.github.jp/enterprise/2.11/user/articles/reviewing-proposed-changes-in-a-pull-request/)
+1. Short description for reviewing pull requests: [link](https://help.github.jp/enterprise/2.11/user/articles/reviewing-proposed-changes-in-a-pull-request/)
  
 # Old project
 
