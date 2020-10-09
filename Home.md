@@ -14,7 +14,7 @@ Branch old-trunk is an exemption: Here we have many new (and old) features in di
 
 # Guideline for setting up local work-environment for contributing in an existing repo
 
-It must be noted, that the python version of the signal processing toolbox is reliant on the local presence of the following repo: https://github.com/fusion-flap/flap thus for full functionality this repo should be cloned, and placed in the python path as well:
+**It must be noted, that the python version of the signal processing toolbox is reliant on the local presence of the following repo: https://github.com/fusion-flap/flap thus for full functionality this repo should be cloned, and placed in the python path as well:**
 > $$_git clone https://github.com/fusion-flap/flap.git_
 
 > placing the "flap" folder in the python path (this can be found in Spyder Tools/PYTHONPATH manager/add path/_flap_path_)
