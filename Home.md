@@ -21,7 +21,7 @@ Usually, your aim is to develop or contribute with some coding to an existing re
 We are done for now with the GitHub interface, finally, we can start to work on our (precious) computer.
 
 3. Clone the master branch 
-> $$_git clone https://github.com/fusion-flap/nti-wavelet-tools.git_) 
+> $$_git clone https://github.com/fusion-flap/nti-wavelet-tools.git_
 
 4. Checkout the branch on which you want to work 
 
