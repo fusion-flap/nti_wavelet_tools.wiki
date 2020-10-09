@@ -20,10 +20,22 @@ Usually, your aim is to develop or contribute with some coding to an existing re
 
 We are done for now with the GitHub interface, finally, we can start to work on our (precious) computer.
 
-3. Clone the master branch ($$_git clone https://github.com/fusion-flap/nti-wavelet-tools.git_) 
-4. Checkout the branch on which you want to work ($$_git checkout issue-branch_)
+3. Clone the master branch 
+> $$_git clone https://github.com/fusion-flap/nti-wavelet-tools.git_) 
+
+4. Checkout the branch on which you want to work 
+
+> $$_git checkout issue-branch_
+
 5. Develop your code
-6. **Commit/push/pull to be finished**
+6. Once you are happy with it or workday is over, and it works (preferably tested!), you shall add, commit, and push your modification to the issue-branch 
+> $$_git add your_modified_file.py_
+
+> $$_git commit -m '#IssueNumber short message'_
+
+> $$_git push_
+
+7. Once the development of the issue is done, it should be merged back to the development branch.
 
 # Useful links
 
