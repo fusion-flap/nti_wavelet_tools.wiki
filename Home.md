@@ -4,7 +4,7 @@ This is a toolset that has just recently been moved to GitHub, and welcomes new 
 
 # Programming languages
 
-Most of the code is in IDL, but we have interfaces to Python modules, and would like to move more into Python. IDL-Python interface requires IDL 8.5 or later and Python3 2.6 or later. New stuff should be mostly Python, now.
+Most of the code is in IDL, but we have interfaces to Python modules and would like to move more into Python. IDL-Python interface requires IDL 8.5 or later and Python 3.6 or later. New stuff should be mostly Python, now.
 
 # Version management strategy
 
