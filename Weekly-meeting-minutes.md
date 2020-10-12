@@ -100,7 +100,7 @@ C. GUI Plotting reviewed
 8. Merge to development next week.
 9. Everyone should test the GUI.
 
-#2020.09.28.
+# 2020.09.28.
 
 1. Data object can handle wavelet transforms, but importing all relevant data should be checked (Marci).
 2. Long-term issues will not necessarily be closed but can be moved to next release.
@@ -110,7 +110,7 @@ C. GUI Plotting reviewed
 6. Menu discussed. Limited functionality to be implemented. https://github.com/fusion-flap/nti-wavelet-tools/issues/4
 7. Gergo will do IDL-Python integration on Thursday. https://github.com/fusion-flap/nti-wavelet-tools/issues/30
 
-#2020.10.05.
+# 2020.10.05.
 1. Installation guide should be formulated. It should be going into the README.md. Marci will implement it.
 2. User's guide would be nice.
 3. Spectrogram -> energy density (plus update colorscale).
@@ -119,7 +119,7 @@ C. GUI Plotting reviewed
 6. Plotting, low frequency (DC) can distort colorscale, it might be beneficial to ignore low frequency DC, and recolor just "interesting part".
 7. Short wait might be nice after loading data. (to have time to print into logging)
 
-#2020.10.12.
+# 2020.10.12.
 1. User-experience branch testing is ongoing - further developments can be seen at its issue [33](https://github.com/fusion-flap/nti-wavelet-tools/issues/33).
 2. Gabor tests the new python gui based on instructions given in README.md
 3. Resized logo needed for it - Gergo will do it.
