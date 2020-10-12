@@ -120,7 +120,7 @@ C. GUI Plotting reviewed
 7. Short wait might be nice after loading data. (to have time to print into logging)
 
 #2020.10.12.
-1. User-experience branch testing is ongoing - further developments can be seen at its issue [#33](https://github.com/fusion-flap/nti-wavelet-tools/issues/33).
+1. User-experience branch testing is ongoing - further developments can be seen at its issue [33](https://github.com/fusion-flap/nti-wavelet-tools/issues/33).
 2. Gabor tests the new python gui based on instructions given in README.md
 3. Resized logo needed for it - Gergo will do it.
 4. Wiki is getting expanded, further ideas for it can be found at [git-community](https://github.com/fusion-flap/nti-wavelet-tools/community).
