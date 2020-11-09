@@ -124,3 +124,8 @@ C. GUI Plotting reviewed
 2. Gabor tests the new python gui based on instructions given in README.md
 3. Resized logo needed for it - Gergo will do it.
 4. Wiki is getting expanded, further ideas for it can be found at [git-community](https://github.com/fusion-flap/nti-wavelet-tools/community).
+
+# 2020.11.09.
+1. Implement time-frequency analysis in the FLAP framework, check if the environment is ready or not.
+2. Separated plotting window for detailed plotting - (clicked point + amplitude/phase diagram)
+3. Any feature devel MUST have a new branch! 
