@@ -126,6 +126,7 @@ C. GUI Plotting reviewed
 4. Wiki is getting expanded, further ideas for it can be found at [git-community](https://github.com/fusion-flap/nti-wavelet-tools/community).
 
 # 2020.11.09.
-1. Implement time-frequency analysis in the FLAP framework, check if the environment is ready or not.
-2. Separated plotting window for detailed plotting - (clicked point + amplitude/phase diagram)
-3. Any feature devel MUST have a new branch! 
+- Higher priority development steps have been discussed:
+1. Check if the FLAP environment is ready or not for implementing time-frequency analysis there.
+2. Separated plotting window for detailed plotting - (clicked point + amplitude/phase diagram). Start to create rough surface
+- Any feature devel MUST have a new branch! 
