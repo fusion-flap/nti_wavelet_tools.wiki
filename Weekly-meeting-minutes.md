@@ -130,3 +130,10 @@ C. GUI Plotting reviewed
 1. Check if the FLAP environment is ready or not for implementing time-frequency analysis there.
 2. Separated plotting window for detailed plotting - (clicked point + amplitude/phase diagram). Start to create rough surface
 - Any feature devel MUST have a new branch! 
+
+# 2020.12.01.
+1. Discussion about testing of the NTIWT.
+2. GUI testing might be possible through the logger
+3. Minor modifications could still go to user-experience
+4. Readme.md was updated by Gergo
+5. Laci should be consulted
