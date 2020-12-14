@@ -137,3 +137,10 @@ C. GUI Plotting reviewed
 3. Minor modifications could still go to user-experience
 4. Readme.md was updated by Gergo
 5. Laci should be consulted
+
+# 2020.12.14.
+1. Discussed main features to be developed: calculation back-end, mode number GUI, ridge following GUI
+2. After release 2.0.0 we will discuss with Geri about a possible IPP contribution to the ridge following GUI
+3. TFTR mode number paper to Geri
+4. Now installing NWT and FLAP to beam --> input to documentation
+5. We see no obstacle of deploying at ASDEX
