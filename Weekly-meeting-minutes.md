@@ -144,3 +144,7 @@ C. GUI Plotting reviewed
 3. TFTR mode number paper to Geri
 4. Now installing NWT and FLAP to beam --> input to documentation
 5. We see no obstacle of deploying at ASDEX
+
+# 2021.01.26.
+1. References for NTI WT should be collected --> see issue #42
+2. IDL-Pyhton GUI path in development --> see issue  #30
